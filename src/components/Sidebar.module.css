@@ -1,0 +1,70 @@
+.sidebar {
+    width: 200px;
+    background-color: #002147;
+    color: white;
+    height: calc(100vh - 60px); 
+    margin-top: 60px;           
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 24px 16px;
+    box-sizing: border-box;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 12px;
+    fill: white;
+    flex-shrink: 0;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Red Hat Display', sans-serif;
+    padding: 8px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.link:hover{
+    background-color: #3399ff33;
+}
+
+
+.link.active {
+    background-color: #3399ff;
+}
+
+
+.logout {
+    margin-top: auto;
+    background: none;
+    border: none;
+    color: #ff6666;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    border-radius: 8px;
+    font-family: 'Red Hat Display', sans-serif;
+}
+
+.logout:hover {
+    background-color: #ff4d4d30;
+}

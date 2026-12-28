@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" width="360" height="72">
+  <rect x="4" y="8" width="56" height="56" rx="14" fill="#0f294a"/>
+  <path d="M18 24v16c0 8 6 14 14 14s14-6 14-14V24h-7v16c0 4-3 7-7 7s-7-3-7-7V24h-7z" fill="#38bdf8"/>
+  <text x="74" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#0f294a">ULOG</text>
+  <text x="74" y="57" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#475569">Logistics &amp; Dispatch Operations Console</text>
+</svg>
